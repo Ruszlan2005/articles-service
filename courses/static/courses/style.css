@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1f2933; background: #f4f6fa; line-height: 1.5; }
+a { color: #2b5fd9; text-decoration: none; }
+.container { width: 860px; max-width: 94%; margin: 0 auto; }
+.container:after, .site-header .container:after { content: ""; display: block; clear: both; }
+.site-header { background: #1d2b53; padding: 16px 0; }
+.logo { float: left; color: #fff; font-size: 22px; font-weight: bold; }
+.site-header nav { float: right; padding-top: 4px; }
+.site-header nav a { color: #cdd6f4; margin-left: 24px; font-size: 16px; }
+.site-header nav a:hover { color: #fff; }
+main { padding-top: 28px; padding-bottom: 40px; min-height: 480px; }
+h1 { font-size: 30px; margin: 0 0 6px; }
+h2 { font-size: 22px; margin: 32px 0 12px; }
+.lead { color: #52606d; margin: 0 0 22px; }
+.card { display: block; background: #fff; border: 1px solid #dde3ee; border-radius: 10px; padding: 18px 22px; margin-bottom: 14px; color: inherit; }
+.card:hover { border-color: #2b5fd9; }
+.card:after { content: ""; display: block; clear: both; }
+.card-title { display: block; font-size: 20px; font-weight: bold; color: #1d2b53; margin-bottom: 6px; }
+.rating { float: right; text-align: right; }
+.rating-value { display: block; font-size: 22px; font-weight: bold; color: #d98a00; }
+.rating-count { display: block; font-size: 13px; color: #7b8794; }
+.rating-none { color: #9aa5b1; font-size: 15px; }
+.badge { display: inline-block; background: #e5edff; color: #2b5fd9; padding: 2px 12px; border-radius: 12px; font-size: 14px; }
+.course-head { background: #fff; border: 1px solid #dde3ee; border-radius: 10px; padding: 22px 26px; }
+.course-head:after { content: ""; display: block; clear: both; }
+.description { margin: 14px 0 0; font-size: 17px; }
+.back { margin: 0 0 14px; }
+.review { background: #fff; border: 1px solid #dde3ee; border-radius: 10px; padding: 14px 20px; margin-bottom: 12px; }
+.review p { margin: 6px 0 0; }
+.stars { color: #d98a00; margin-left: 12px; letter-spacing: 2px; }
+.date { float: right; color: #9aa5b1; font-size: 14px; }
+.empty { color: #7b8794; }
+.review-form { background: #fff; border: 1px solid #dde3ee; border-radius: 10px; padding: 18px 22px; }
+.review-form label { display: block; font-weight: bold; margin-bottom: 4px; }
+.review-form input[type=text], .review-form select, .review-form textarea { width: 100%; padding: 8px 10px; border: 1px solid #c5ccd8; border-radius: 6px; font-size: 16px; font-family: inherit; }
+.review-form button { background: #2b5fd9; color: #fff; border: 0; border-radius: 6px; padding: 10px 26px; font-size: 16px; cursor: pointer; }
+.site-footer { background: #1d2b53; color: #cdd6f4; padding: 16px 0; font-size: 14px; text-align: center; }

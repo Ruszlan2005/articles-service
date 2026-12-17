@@ -1,0 +1,11 @@
+{% extends 'courses/base.html' %}
+{% block title %}Курсы — отзывы{% endblock %}
+{% block content %}
+  <h1>Образовательные курсы</h1>
+  <p class="lead">Выберите курс, чтобы прочитать отзывы или оставить свой.</p>
+  {% for course in courses %}
+    {% include 'courses/_card.html' %}
+  {% empty %}
+    <p class="empty">Курсов пока нет.</p>
+  {% endfor %}
+{% endblock %}

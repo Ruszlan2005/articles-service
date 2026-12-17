@@ -1,0 +1,11 @@
+{% extends 'courses/base.html' %}
+{% block title %}Рекомендуемые курсы{% endblock %}
+{% block content %}
+  <h1>Рекомендуемые курсы</h1>
+  <p class="lead">Курсы со средней оценкой выше 4,5.</p>
+  {% for course in courses %}
+    {% include 'courses/_card.html' %}
+  {% empty %}
+    <p class="empty">Пока нет курсов с оценкой выше 4,5.</p>
+  {% endfor %}
+{% endblock %}

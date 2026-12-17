@@ -1,0 +1,12 @@
+<a class="card" href="{% url 'course_detail' course.pk %}">
+  <span class="rating">
+    {% if course.avg_rating %}
+      <span class="rating-value">★ {{ course.avg_rating|floatformat:1 }}</span>
+      <span class="rating-count">отзывов: {{ course.reviews_count }}</span>
+    {% else %}
+      <span class="rating-none">Нет оценок</span>
+    {% endif %}
+  </span>
+  <span class="card-title">{{ course.title }}</span>
+  <span class="badge">{{ course.platform.name }}</span>
+</a>
